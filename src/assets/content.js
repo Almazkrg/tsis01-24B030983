@@ -3,10 +3,10 @@ window.SITE = {
  "defaultLang": "en",
  "langs": {
   "en": {
-   "brand": "portfolio",
+   "brand": "almaz",
    "meta": {
-    "title": "[TODO: Your name] — KBTU student portfolio",
-    "description": "Personal website of a KBTU student: education, subjects, activities, projects and plans."
+    "title": "Almaz Assalbek — Backend Developer, KBTU student",
+    "description": "Personal website of Almaz Assalbek: KBTU software engineering student and Python/Django backend developer."
    },
    "nav": {
     "skip": "Skip to content",
@@ -15,15 +15,15 @@ window.SITE = {
     "intro": "Intro",
     "education": "Education",
     "subjects": "Subjects",
-    "activities": "Activities",
+    "activities": "Achievements",
     "projects": "Projects",
     "plans": "Plans",
     "contact": "Contact",
     "privacy": "Privacy"
    },
    "intro": {
-    "heading": "Hi, I am [TODO: Your name].",
-    "text": "I study at Kazakh-British Technical University (KBTU). This site shows what I study, what I have built and where I want to go next. [TODO: one honest sentence about your main interest]",
+    "heading": "Hi, I am Almaz Assalbek.",
+    "text": "I am a backend developer working with Python and Django, and a third-year student at Kazakh-British Technical University (KBTU). I build REST APIs, design database models and make queries faster. I also enjoy competitive programming.",
     "cta": "See my projects",
     "panelLabel": "Profile summary",
     "panel": {
@@ -31,7 +31,7 @@ window.SITE = {
      "rows": [
       [
        "name",
-       "[TODO: Your name]"
+       "Almaz Assalbek"
       ],
       [
        "university",
@@ -39,7 +39,11 @@ window.SITE = {
       ],
       [
        "major",
-       "[TODO: your major]"
+       "Computer Systems and Software Engineering"
+      ],
+      [
+       "stack",
+       "Python, Django, DRF, FastAPI, PostgreSQL, Docker"
       ],
       [
        "languages",
@@ -47,7 +51,7 @@ window.SITE = {
       ],
       [
        "interests",
-       "[TODO: 2-3 interests]"
+       "backend, algorithms, databases"
       ]
      ]
     }
@@ -57,19 +61,19 @@ window.SITE = {
     "facts": [
      [
       "University",
-      "Kazakh-British Technical University (KBTU)"
+      "Kazakh-British Technical University (KBTU), Almaty"
      ],
      [
       "Major",
-      "[TODO: your major]"
+      "Computer Systems and Software Engineering"
      ],
      [
-      "Study years",
-      "[TODO: e.g. 2025 – present]"
+      "Level",
+      "Bachelor, third year"
      ],
      [
       "Previous school",
-      "[TODO: name of your high school]"
+      "Baiqadam JBBM"
      ]
     ]
    },
@@ -78,56 +82,76 @@ window.SITE = {
     "intro": "A selection of courses I completed and what I learned in each. No grades are published.",
     "items": [
      {
-      "title": "[TODO: subject 1]",
-      "text": "[TODO: one accurate sentence about what you learned]"
+      "title": "Operating Systems",
+      "text": "Processes and threads, memory management, file systems and how the operating system manages hardware."
      },
      {
-      "title": "[TODO: subject 2]",
-      "text": "[TODO: one accurate sentence about what you learned]"
+      "title": "Object-Oriented Programming",
+      "text": "Classes, inheritance, polymorphism, encapsulation and designing programs from objects."
      },
      {
-      "title": "[TODO: subject 3]",
-      "text": "[TODO: one accurate sentence about what you learned]"
+      "title": "Web Development (Django, Angular)",
+      "text": "Building web applications with Django on the backend and Angular on the frontend."
+     },
+     {
+      "title": "Machine Learning",
+      "text": "Core machine learning ideas: training models on data, evaluating them and applying them to simple tasks."
+     },
+     {
+      "title": "Databases",
+      "text": "Relational data modeling, SQL queries and how databases store and retrieve data."
+     },
+     {
+      "title": "ICPC 1 and ICPC 2",
+      "text": "Competitive programming courses on algorithms and solving problems under time limits."
      }
     ]
    },
    "activities": {
-    "heading": "Hobbies, achievements and activities",
+    "heading": "Achievements and activities",
     "items": [
      {
-      "title": "[TODO: hobby]",
-      "text": "[TODO: short description]"
+      "title": "Competitive programming",
+      "text": "Solved 200+ problems on LeetCode, 500+ on Codeforces and 250+ on ACMP."
      },
      {
-      "title": "[TODO: achievement]",
-      "text": "[TODO: short, truthful description]"
+      "title": "ICPC 2024",
+      "text": "Quarterfinalist, top 30 in Kazakhstan."
      },
      {
-      "title": "[TODO: extracurricular activity]",
-      "text": "[TODO: your role and period]"
+      "title": "SDU Hackathon",
+      "text": "3rd place."
+     },
+     {
+      "title": "Regional Olympiad in Mathematics and Informatics",
+      "text": "3rd place."
      }
     ]
    },
    "projects": {
-    "heading": "Projects",
+    "heading": "Projects and experience",
     "items": [
      {
       "title": "This website",
       "text": "A three-language personal website built with an AI coding assistant. Requirements, design, tests and AI use are documented in the repository.",
-      "url": "https://github.com/[TODO: your-github]/tsis01-[TODO: StudentID]"
+      "url": "https://github.com/Almazkrg/tsis01-24B030983"
      },
      {
-      "title": "[TODO: project 2]",
-      "text": "[TODO: what it does and what you did; add a link only if it is safe to publish]"
+      "title": "Junior Backend Developer, Porttus AI",
+      "text": "10 months. Designed Django models for new business entities, built REST APIs with Django REST Framework (ViewSets, serializers, filters), sped up APIs with select_related and prefetch_related, added search with django-filter, and took part in code reviews."
+     },
+     {
+      "title": "Django REST API projects",
+      "text": "Backend services and REST APIs for web applications, with PostgreSQL, Django ORM, serialization, filtering and structured API design."
      }
     ]
    },
    "plans": {
     "heading": "Future plans",
     "items": [
-     "[TODO: next study goal]",
-     "[TODO: skill you want to build]",
-     "[TODO: career direction]"
+     "Finish my bachelor's degree in Computer Systems and Software Engineering at KBTU.",
+     "Deepen my backend skills and learn how machine learning models are deployed and maintained in production.",
+     "Work as a software engineer or as an MLOps engineer."
     ]
    },
    "contact": {
@@ -136,13 +160,13 @@ window.SITE = {
     "items": [
      {
       "label": "GitHub",
-      "value": "[TODO: your GitHub username]",
-      "url": "https://github.com/[TODO: your-github]"
+      "value": "Almazkrg",
+      "url": "https://github.com/Almazkrg"
      },
      {
-      "label": "LinkedIn",
-      "value": "[TODO: your profile name]",
-      "url": "https://www.linkedin.com/in/[TODO: your-profile]"
+      "label": "Telegram",
+      "value": "@lllmaz",
+      "url": "https://t.me/lllmaz"
      }
     ]
    },
@@ -151,13 +175,13 @@ window.SITE = {
     "text": "This site shows only information I chose to publish. It does not contain a phone number, home address, grades, documents or private photos.",
     "storage": "The site has no analytics and no cookies. Your browser stores one value, your language choice, so the page opens in the same language next time."
    },
-   "footer": "Personal website for the Software Engineering course at KBTU, 2026."
+   "footer": "Almaz Assalbek"
   },
   "ru": {
-   "brand": "портфолио",
+   "brand": "almaz",
    "meta": {
-    "title": "[TODO: Ваше имя] — портфолио студента КБТУ",
-    "description": "Персональный сайт студента КБТУ: образование, предметы, активности, проекты и планы."
+    "title": "Алмаз Асалбек — Backend-разработчик, студент КБТУ",
+    "description": "Персональный сайт Алмаза Асалбека: студент КБТУ (программная инженерия) и backend-разработчик на Python/Django."
    },
    "nav": {
     "skip": "Перейти к содержимому",
@@ -166,15 +190,15 @@ window.SITE = {
     "intro": "Главная",
     "education": "Образование",
     "subjects": "Предметы",
-    "activities": "Активности",
+    "activities": "Достижения",
     "projects": "Проекты",
     "plans": "Планы",
     "contact": "Контакты",
     "privacy": "Приватность"
    },
    "intro": {
-    "heading": "Привет, я [TODO: Ваше имя].",
-    "text": "Я учусь в Казахстанско-Британском техническом университете (КБТУ). На сайте показано, что я изучаю, что уже создал и к чему стремлюсь. [TODO: одно честное предложение о главном интересе]",
+    "heading": "Привет, я Алмаз Асалбек.",
+    "text": "Я backend-разработчик на Python и Django и студент третьего курса Казахстанско-Британского технического университета (КБТУ). Создаю REST API, проектирую модели баз данных и ускоряю запросы. Также увлекаюсь спортивным программированием.",
     "cta": "Мои проекты",
     "panelLabel": "Краткий профиль",
     "panel": {
@@ -182,7 +206,7 @@ window.SITE = {
      "rows": [
       [
        "имя",
-       "[TODO: Ваше имя]"
+       "Алмаз Асалбек"
       ],
       [
        "университет",
@@ -190,7 +214,11 @@ window.SITE = {
       ],
       [
        "специальность",
-       "[TODO: специальность]"
+       "Компьютерные системы и программная инженерия"
+      ],
+      [
+       "стек",
+       "Python, Django, DRF, FastAPI, PostgreSQL, Docker"
       ],
       [
        "языки",
@@ -198,7 +226,7 @@ window.SITE = {
       ],
       [
        "интересы",
-       "[TODO: 2-3 интереса]"
+       "backend, алгоритмы, базы данных"
       ]
      ]
     }
@@ -208,19 +236,19 @@ window.SITE = {
     "facts": [
      [
       "Университет",
-      "Казахстанско-Британский технический университет (КБТУ)"
+      "Казахстанско-Британский технический университет (КБТУ), Алматы"
      ],
      [
       "Специальность",
-      "[TODO: специальность]"
+      "Компьютерные системы и программная инженерия"
      ],
      [
-      "Годы обучения",
-      "[TODO: например, 2025 – настоящее время]"
+      "Уровень",
+      "Бакалавриат, третий курс"
      ],
      [
       "Предыдущая школа",
-      "[TODO: название школы]"
+      "Байкадамская ОШ"
      ]
     ]
    },
@@ -229,56 +257,76 @@ window.SITE = {
     "intro": "Подборка пройденных курсов и того, чему я в них научился. Оценки не публикуются.",
     "items": [
      {
-      "title": "[TODO: предмет 1]",
-      "text": "[TODO: одно точное предложение о том, чему вы научились]"
+      "title": "Операционные системы",
+      "text": "Процессы и потоки, управление памятью, файловые системы и то, как операционная система управляет оборудованием."
      },
      {
-      "title": "[TODO: предмет 2]",
-      "text": "[TODO: одно точное предложение о том, чему вы научились]"
+      "title": "Объектно-ориентированное программирование",
+      "text": "Классы, наследование, полиморфизм, инкапсуляция и проектирование программ из объектов."
      },
      {
-      "title": "[TODO: предмет 3]",
-      "text": "[TODO: одно точное предложение о том, чему вы научились]"
+      "title": "Веб-разработка (Django, Angular)",
+      "text": "Создание веб-приложений: Django на стороне сервера и Angular на стороне клиента."
+     },
+     {
+      "title": "Машинное обучение",
+      "text": "Основы машинного обучения: обучение моделей на данных, их оценка и применение к простым задачам."
+     },
+     {
+      "title": "Базы данных",
+      "text": "Реляционное моделирование данных, SQL-запросы и то, как базы данных хранят и извлекают информацию."
+     },
+     {
+      "title": "ICPC 1 и ICPC 2",
+      "text": "Курсы по спортивному программированию: алгоритмы и решение задач в условиях ограничения по времени."
      }
     ]
    },
    "activities": {
-    "heading": "Хобби, достижения и активности",
+    "heading": "Достижения и активности",
     "items": [
      {
-      "title": "[TODO: хобби]",
-      "text": "[TODO: краткое описание]"
+      "title": "Спортивное программирование",
+      "text": "Решил 200+ задач на LeetCode, 500+ на Codeforces и 250+ на ACMP."
      },
      {
-      "title": "[TODO: достижение]",
-      "text": "[TODO: краткое правдивое описание]"
+      "title": "ICPC 2024",
+      "text": "Четвертьфиналист, топ-30 в Казахстане."
      },
      {
-      "title": "[TODO: внеучебная активность]",
-      "text": "[TODO: ваша роль и период]"
+      "title": "Хакатон SDU",
+      "text": "3 место."
+     },
+     {
+      "title": "Областная олимпиада по математике и информатике",
+      "text": "3 место."
      }
     ]
    },
    "projects": {
-    "heading": "Проекты",
+    "heading": "Проекты и опыт",
     "items": [
      {
       "title": "Этот сайт",
       "text": "Персональный сайт на трёх языках, созданный с помощью ИИ-ассистента. Требования, дизайн, тесты и использование ИИ описаны в репозитории.",
-      "url": "https://github.com/[TODO: your-github]/tsis01-[TODO: StudentID]"
+      "url": "https://github.com/Almazkrg/tsis01-24B030983"
      },
      {
-      "title": "[TODO: проект 2]",
-      "text": "[TODO: что делает и в чём ваш вклад; ссылку добавляйте, только если её безопасно публиковать]"
+      "title": "Junior Backend Developer, Porttus AI",
+      "text": "10 месяцев. Проектировал модели Django для новых бизнес-сущностей, создавал REST API на Django REST Framework (ViewSets, сериализаторы, фильтры), ускорял API через select_related и prefetch_related, добавил поиск с django-filter и участвовал в код-ревью."
+     },
+     {
+      "title": "Проекты на Django REST API",
+      "text": "Backend-сервисы и REST API для веб-приложений: PostgreSQL, Django ORM, сериализация, фильтрация и продуманная структура API."
      }
     ]
    },
    "plans": {
     "heading": "Планы на будущее",
     "items": [
-     "[TODO: ближайшая учебная цель]",
-     "[TODO: навык, который хотите развить]",
-     "[TODO: карьерное направление]"
+     "Окончить бакалавриат по специальности «Компьютерные системы и программная инженерия» в КБТУ.",
+     "Углубить навыки backend-разработки и изучить, как модели машинного обучения внедряются и поддерживаются в продакшене.",
+     "Работать инженером-программистом или MLOps-инженером."
     ]
    },
    "contact": {
@@ -287,13 +335,13 @@ window.SITE = {
     "items": [
      {
       "label": "GitHub",
-      "value": "[TODO: ваш логин GitHub]",
-      "url": "https://github.com/[TODO: your-github]"
+      "value": "Almazkrg",
+      "url": "https://github.com/Almazkrg"
      },
      {
-      "label": "LinkedIn",
-      "value": "[TODO: имя профиля]",
-      "url": "https://www.linkedin.com/in/[TODO: your-profile]"
+      "label": "Telegram",
+      "value": "@lllmaz",
+      "url": "https://t.me/lllmaz"
      }
     ]
    },
@@ -302,13 +350,13 @@ window.SITE = {
     "text": "На сайте только та информация, которую я сам решил опубликовать. Здесь нет номера телефона, домашнего адреса, оценок, документов и личных фото.",
     "storage": "На сайте нет аналитики и cookie. Браузер сохраняет одно значение — выбранный язык, чтобы в следующий раз страница открылась на нём."
    },
-   "footer": "Персональный сайт для курса Software Engineering, КБТУ, 2026."
+   "footer": "Almaz Assalbek"
   },
   "kk": {
-   "brand": "портфолио",
+   "brand": "almaz",
    "meta": {
-    "title": "[TODO: Аты-жөніңіз] — КБТУ студентінің портфолиосы",
-    "description": "КБТУ студентінің жеке сайты: білімі, пәндері, белсенділігі, жобалары және жоспарлары."
+    "title": "Алмаз Асалбек — Backend әзірлеуші, КБТУ студенті",
+    "description": "Алмаз Асалбектің жеке сайты: КБТУ-дың бағдарламалық жасақтама инженериясы студенті және Python/Django backend әзірлеушісі."
    },
    "nav": {
     "skip": "Мазмұнға өту",
@@ -317,15 +365,15 @@ window.SITE = {
     "intro": "Басты бет",
     "education": "Білім",
     "subjects": "Пәндер",
-    "activities": "Белсенділік",
+    "activities": "Жетістіктер",
     "projects": "Жобалар",
     "plans": "Жоспарлар",
     "contact": "Байланыс",
     "privacy": "Құпиялылық"
    },
    "intro": {
-    "heading": "Сәлем, мен [TODO: аты-жөніңіз].",
-    "text": "Мен Қазақстан-Британ техникалық университетінде (КБТУ) оқимын. Бұл сайтта не оқитыным, нені жасағаным және алдағы мақсатым көрсетілген. [TODO: басты қызығушылығыңыз туралы бір шынайы сөйлем]",
+    "heading": "Сәлем, мен Алмаз Асалбекпін.",
+    "text": "Мен Python мен Django-мен жұмыс істейтін backend әзірлеушімін және Қазақстан-Британ техникалық университетінің (КБТУ) үшінші курс студентімін. REST API жасаймын, дерекқор модельдерін жобалаймын және сұраныстарды жылдамдатамын. Сонымен қатар спорттық бағдарламалаумен айналысамын.",
     "cta": "Жобаларым",
     "panelLabel": "Қысқаша профиль",
     "panel": {
@@ -333,7 +381,7 @@ window.SITE = {
      "rows": [
       [
        "аты",
-       "[TODO: аты-жөніңіз]"
+       "Алмаз Асалбек"
       ],
       [
        "университет",
@@ -341,7 +389,11 @@ window.SITE = {
       ],
       [
        "мамандық",
-       "[TODO: мамандығыңыз]"
+       "Компьютерлік жүйелер және бағдарламалық жасақтама инженериясы"
+      ],
+      [
+       "стек",
+       "Python, Django, DRF, FastAPI, PostgreSQL, Docker"
       ],
       [
        "тілдер",
@@ -349,7 +401,7 @@ window.SITE = {
       ],
       [
        "қызығушылық",
-       "[TODO: 2-3 қызығушылық]"
+       "backend, алгоритмдер, дерекқорлар"
       ]
      ]
     }
@@ -359,19 +411,19 @@ window.SITE = {
     "facts": [
      [
       "Университет",
-      "Қазақстан-Британ техникалық университеті (КБТУ)"
+      "Қазақстан-Британ техникалық университеті (КБТУ), Алматы"
      ],
      [
       "Мамандық",
-      "[TODO: мамандығыңыз]"
+      "Компьютерлік жүйелер және бағдарламалық жасақтама инженериясы"
      ],
      [
-      "Оқу жылдары",
-      "[TODO: мысалы, 2025 – қазіргі уақыт]"
+      "Деңгей",
+      "Бакалавриат, үшінші курс"
      ],
      [
       "Алдыңғы мектеп",
-      "[TODO: мектептің атауы]"
+      "Байқадам ЖББМ"
      ]
     ]
    },
@@ -380,56 +432,76 @@ window.SITE = {
     "intro": "Өтілген курстардан таңдау және әр курста не үйренгенім. Бағалар жарияланбайды.",
     "items": [
      {
-      "title": "[TODO: 1-пән]",
-      "text": "[TODO: не үйренгеніңіз туралы бір нақты сөйлем]"
+      "title": "Операциялық жүйелер",
+      "text": "Процестер мен ағындар, жадты басқару, файл жүйелері және операциялық жүйенің құрылғыларды басқару тәсілі."
      },
      {
-      "title": "[TODO: 2-пән]",
-      "text": "[TODO: не үйренгеніңіз туралы бір нақты сөйлем]"
+      "title": "Объектіге бағытталған бағдарламалау",
+      "text": "Кластар, мұрагерлік, полиморфизм, инкапсуляция және бағдарламаны объектілерден жобалау."
      },
      {
-      "title": "[TODO: 3-пән]",
-      "text": "[TODO: не үйренгеніңіз туралы бір нақты сөйлем]"
+      "title": "Веб-әзірлеу (Django, Angular)",
+      "text": "Веб-қосымшаларды жасау: сервер жағында Django, клиент жағында Angular."
+     },
+     {
+      "title": "Машиналық оқыту",
+      "text": "Машиналық оқытудың негіздері: модельдерді деректермен оқыту, бағалау және қарапайым есептерге қолдану."
+     },
+     {
+      "title": "Дерекқорлар",
+      "text": "Реляциялық деректерді модельдеу, SQL сұраныстары және дерекқордың ақпаратты сақтау мен іздеу тәсілі."
+     },
+     {
+      "title": "ICPC 1 және ICPC 2",
+      "text": "Спорттық бағдарламалау курстары: алгоритмдер және уақыт шектеуімен есеп шығару."
      }
     ]
    },
    "activities": {
-    "heading": "Хобби, жетістіктер және белсенділік",
+    "heading": "Жетістіктер және белсенділік",
     "items": [
      {
-      "title": "[TODO: хобби]",
-      "text": "[TODO: қысқаша сипаттама]"
+      "title": "Спорттық бағдарламалау",
+      "text": "LeetCode-та 200+, Codeforces-те 500+, ACMP-да 250+ есеп шештім."
      },
      {
-      "title": "[TODO: жетістік]",
-      "text": "[TODO: қысқа, шынайы сипаттама]"
+      "title": "ICPC 2024",
+      "text": "Ширек финалист, Қазақстанда топ-30."
      },
      {
-      "title": "[TODO: сабақтан тыс іс-шара]",
-      "text": "[TODO: рөліңіз және кезеңі]"
+      "title": "SDU хакатоны",
+      "text": "3-орын."
+     },
+     {
+      "title": "Математика және информатика бойынша облыстық олимпиада",
+      "text": "3-орын."
      }
     ]
    },
    "projects": {
-    "heading": "Жобалар",
+    "heading": "Жобалар және тәжірибе",
     "items": [
      {
       "title": "Осы сайт",
       "text": "ЖИ көмекшісінің көмегімен жасалған үш тілді жеке сайт. Талаптар, дизайн, тестілер және ЖИ қолдану репозиторийде сипатталған.",
-      "url": "https://github.com/[TODO: your-github]/tsis01-[TODO: StudentID]"
+      "url": "https://github.com/Almazkrg/tsis01-24B030983"
      },
      {
-      "title": "[TODO: 2-жоба]",
-      "text": "[TODO: не істейді және сіздің үлесіңіз; сілтемені жариялауға қауіпсіз болса ғана қосыңыз]"
+      "title": "Junior Backend Developer, Porttus AI",
+      "text": "10 ай. Жаңа бизнес-нысандарға арналған Django модельдерін жобаладым, Django REST Framework-пен (ViewSets, сериализаторлар, сүзгілер) REST API жасадым, select_related және prefetch_related арқылы API-ды жылдамдаттым, django-filter көмегімен іздеу қостым және код-ревьюға қатыстым."
+     },
+     {
+      "title": "Django REST API жобалары",
+      "text": "Веб-қосымшаларға арналған backend сервистері мен REST API: PostgreSQL, Django ORM, сериализация, сүзгілеу және жүйелі API құрылымы."
      }
     ]
    },
    "plans": {
     "heading": "Болашақ жоспарлар",
     "items": [
-     "[TODO: жақын оқу мақсаты]",
-     "[TODO: дамытқыңыз келетін дағды]",
-     "[TODO: мансап бағыты]"
+     "КБТУ-да «Компьютерлік жүйелер және бағдарламалық жасақтама инженериясы» мамандығы бойынша бакалавриатты бітіру.",
+     "Backend дағдыларымды тереңдету және машиналық оқыту модельдерінің өндірісте қалай енгізіліп, қолдау көрсетілетінін үйрену.",
+     "Бағдарламалық жасақтама инженері немесе MLOps инженері болып жұмыс істеу."
     ]
    },
    "contact": {
@@ -438,13 +510,13 @@ window.SITE = {
     "items": [
      {
       "label": "GitHub",
-      "value": "[TODO: GitHub логиніңіз]",
-      "url": "https://github.com/[TODO: your-github]"
+      "value": "Almazkrg",
+      "url": "https://github.com/Almazkrg"
      },
      {
-      "label": "LinkedIn",
-      "value": "[TODO: профиль атауы]",
-      "url": "https://www.linkedin.com/in/[TODO: your-profile]"
+      "label": "Telegram",
+      "value": "@lllmaz",
+      "url": "https://t.me/lllmaz"
      }
     ]
    },
@@ -453,7 +525,7 @@ window.SITE = {
     "text": "Сайтта тек өзім жариялауды таңдаған ақпарат бар. Мұнда телефон нөмірі, үй мекенжайы, бағалар, құжаттар және жеке фотолар жоқ.",
     "storage": "Сайтта аналитика мен cookie жоқ. Браузер бір мәнді ғана сақтайды: таңдалған тіл, келесі жолы бет сол тілде ашылуы үшін."
    },
-   "footer": "Software Engineering курсына арналған жеке сайт, КБТУ, 2026."
+   "footer": "Almaz Assalbek"
   }
  }
 };
