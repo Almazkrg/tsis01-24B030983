@@ -1,7 +1,7 @@
 ---
 id: 1
 date:
-tool:
+tool: Claude (claude.ai)
 model:
 stage: planning
 ---

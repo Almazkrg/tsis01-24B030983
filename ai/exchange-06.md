@@ -1,7 +1,7 @@
 ---
 id: 6
 date:
-tool:
+tool: Claude (claude.ai)
 model:
 stage: review
 ---

@@ -1,4 +1,5 @@
-URL: https://
+URL: https://TODO-your-subdomain.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required
 Known limitations:
+- TODO: list real limitations, for example: content needs JavaScript; no contact form.
