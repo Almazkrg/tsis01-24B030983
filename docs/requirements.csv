@@ -1,1 +1,37 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (KK/RU/EN) on every main page,high,1
+FR-02,FR,,"Switching language updates all text, page title, meta description and <html lang>; the choice is remembered",high,1
+FR-03,FR,,Home section introduces the author in a few sentences with a clear call to action,high,1
+FR-04,FR,,"Education section shows KBTU, major and previous high school",high,1
+FR-05,FR,,Subjects section lists completed courses with accurate descriptions and no grades,medium,1
+FR-06,FR,,"Activities section shows hobbies, achievements and extracurricular activities",medium,1
+FR-07,FR,,Projects section lists projects with links only when safe to publish,medium,2
+FR-08,FR,,Plans section describes future study and career plans,medium,2
+FR-09,FR,,Contact section offers a channel that exposes no phone number or address; a privacy statement is present,high,1
+FR-10,FR,,Navigation reaches every section by anchor links; on small screens it opens from a menu button,high,2
+NFR-01,NFR,,Responsive: no horizontal scrolling at 375 px width,high,1
+NFR-02,NFR,,"Accessibility: alt text on images, visible keyboard focus, sufficient contrast, correct lang attribute, skip link",high,1
+NFR-03,NFR,,"Privacy: no phone, home address, grades, documents or private photos in site or repository",high,1
+NFR-04,NFR,,"Security: HTTPS only, no http:// assets, no secrets in repository or history, no third-party scripts",high,1
+NFR-05,NFR,,Performance: first load under 200 KB with no external requests besides the site itself,medium,2
+NFR-06,NFR,,"Maintainability: all text lives in content.js, presentation in style.css, behaviour in app.js",medium,1
+NFR-07,NFR,,"Usability: Kazakh, Russian and English versions are complete and consistent",high,1
+US-01,US,FR-01,As a Russian-speaking visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all visible text is Russian",high,1
+AC-02,AC,US-01,"Given I selected RU, When I scroll to any section, Then no English or Kazakh text remains",high,1
+US-02,US,FR-02,As a Kazakh-speaking visitor I want the page to declare its language so that screen readers pronounce it correctly,high,1
+AC-03,AC,US-02,"Given the home page, When I select KK, Then <html lang> equals kk and the page title is in Kazakh",high,1
+AC-04,AC,US-02,"Given I selected EN, When I reload the page, Then the page stays in English",medium,1
+US-03,US,FR-04,"As a recruiter I want to see the university, major and school quickly",high,1
+AC-05,AC,US-03,"Given the home page, When I open the Education section, Then KBTU, the major and the previous school are shown",high,1
+US-04,US,FR-10,As a mobile visitor I want a menu so that I can reach every section on a small screen,high,2
+AC-06,AC,US-04,"Given a 375 px wide screen, When I tap the menu button, Then the navigation opens and links reach all eight sections",high,2
+AC-07,AC,US-04,"Given a 375 px wide screen, When I open any language, Then the page has no horizontal scrolling",high,2
+US-05,US,FR-09,As a visitor I want to contact the author without the author exposing a phone number or address,high,1
+AC-08,AC,US-05,"Given the Contact section, When I read it, Then only GitHub or LinkedIn style links are offered",high,1
+AC-09,AC,US-05,"Given the Privacy section, When I read it in any language, Then it states what is not published and what the browser stores",medium,1
+US-06,US,FR-07,As a visitor I want to open the author's projects and know that external links are safe,medium,2
+AC-10,AC,US-06,"Given the Projects section, When I click a project link, Then it opens over HTTPS in a new tab with rel noopener",medium,2
+US-07,US,NFR-02,As a keyboard user I want to operate the whole site without a mouse,high,1
+AC-11,AC,US-07,"Given the home page, When I press Tab, Then the skip link appears first and every control shows a visible focus outline",high,1
+AC-12,AC,US-07,"Given the page, When I check images and landmarks, Then every image has alt text and sections have headings",high,1
