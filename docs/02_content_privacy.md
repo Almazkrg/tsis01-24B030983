@@ -18,7 +18,7 @@
 | Previous high school | public | required by the brief; TODO confirm |
 | Completed subjects (names, descriptions) | public | no grades |
 | Hobbies, achievements | public | only those you choose |
-| GitHub / LinkedIn | public | contact channel |
+| GitHub / Telegram | public | contact channel |
 | Phone number, home address, student ID in the page | omitted | private identifier |
 | Grades, transcripts, documents, private photos | omitted | brief forbids |
 | Photos or names of other people | omitted | no permission obtained |
@@ -34,4 +34,4 @@ No photographs or information about other people are published. TODO: if you add
 - **Account security:** hosting and GitHub accounts use unique passwords and 2FA where offered; no credentials in the repository or history.
 
 ## Contact method
-Links to GitHub and LinkedIn. No e-mail address, phone number or contact form is published, so there is nothing to scrape and no form data to protect.
+Links to GitHub and Telegram. No e-mail address, phone number or contact form is published, so there is nothing to scrape and no form data to protect.

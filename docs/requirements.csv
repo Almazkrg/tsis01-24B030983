@@ -28,7 +28,7 @@ US-04,US,FR-10,As a mobile visitor I want a menu so that I can reach every secti
 AC-06,AC,US-04,"Given a 375 px wide screen, When I tap the menu button, Then the navigation opens and links reach all eight sections",high,2
 AC-07,AC,US-04,"Given a 375 px wide screen, When I open any language, Then the page has no horizontal scrolling",high,2
 US-05,US,FR-09,As a visitor I want to contact the author without the author exposing a phone number or address,high,1
-AC-08,AC,US-05,"Given the Contact section, When I read it, Then only GitHub or LinkedIn style links are offered",high,1
+AC-08,AC,US-05,"Given the Contact section, When I read it, Then only GitHub or Telegram style links are offered",high,1
 AC-09,AC,US-05,"Given the Privacy section, When I read it in any language, Then it states what is not published and what the browser stores",medium,1
 US-06,US,FR-07,As a visitor I want to open the author's projects and know that external links are safe,medium,2
 AC-10,AC,US-06,"Given the Projects section, When I click a project link, Then it opens over HTTPS in a new tab with rel noopener",medium,2
