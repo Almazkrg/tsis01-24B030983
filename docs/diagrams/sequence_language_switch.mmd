@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant A as app.js
+  participant C as content.js (window.SITE)
+  V->>B: open index.html
+  B->>A: load scripts
+  A->>A: pickLang(): ?lang, then localStorage, then default
+  A->>C: read texts for lang
+  A->>B: render(lang): update html lang, title, meta, sections
+  V->>B: click button lang-ru
+  B->>A: click handler
+  A->>B: localStorage.setItem site-lang = ru
+  A->>C: read texts for ru
+  A->>B: render(ru) and update URL ?lang=ru

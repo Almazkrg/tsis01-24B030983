@@ -1,0 +1,16 @@
+flowchart LR
+  subgraph Browser
+    HTML[index.html: structure, data-section, data-testid]
+    CSS[style.css: design tokens, layout]
+    JS[app.js: render, setLang, menu]
+    DATA[content.js: kk ru en texts]
+    LS[(localStorage: site-lang)]
+  end
+  HTML --> CSS
+  HTML --> JS
+  JS --> DATA
+  JS <--> LS
+  Host[InfinityFree over HTTPS] --> HTML
+  Host --> CSS
+  Host --> JS
+  Host --> DATA
