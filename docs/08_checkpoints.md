@@ -3,12 +3,27 @@
 Record only checkpoints that really happened. If one did not happen, write "did not happen".
 
 ## 01 Requirements
-Date: TODO  Teacher feedback: TODO  Change made: TODO
+Status: happened (author-reported; not independently verified)
+Date: not supplied
+Teacher feedback: not supplied
+Change made: no specific change attributed to this checkpoint in the supplied record
 ## 02 Design
-Date: TODO  Teacher feedback: TODO  Change made: TODO
+Status: happened (author-reported; not independently verified)
+Date: not supplied
+Teacher feedback: not supplied
+Change made: no specific change attributed to this checkpoint in the supplied record
 ## 03 Prototype
-Date: TODO  Teacher feedback: TODO  Change made: TODO
+Status: happened (author-reported; not independently verified)
+Date: not supplied
+Teacher feedback: not supplied
+Change made: no specific change attributed to this checkpoint in the supplied record
 ## 04 Quality
-Date: TODO  Teacher feedback: TODO  Change made: TODO
+Status: happened (author-reported; not independently verified)
+Date: not supplied
+Teacher feedback: not supplied
+Change made: no specific change attributed to this checkpoint in the supplied record
 ## 05 Launch
-Date: TODO  Teacher feedback: TODO  Change made: TODO
+Status: happened (author-reported; not independently verified)
+Date: not supplied
+Teacher feedback: not supplied
+Change made: no specific change attributed to this checkpoint in the supplied record

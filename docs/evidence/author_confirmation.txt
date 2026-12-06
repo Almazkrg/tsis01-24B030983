@@ -1,0 +1,2 @@
+2026-12-06: the author wrote "бари отып тур" (all are passing/complete) in response to questions about supervision checkpoints, a second browser, other-person testing and 375 px/mobile menu retesting.
+This is the author's general confirmation, not independently observed individual results. Exact checkpoint dates, teacher comments, the participant's initials/device/timing, and separate 375 px screenshots were not supplied. The attached original screenshots show 400 px device mode.

@@ -1,0 +1,15 @@
+Date: 2026-12-06
+Tester: AI assistant; browser: Chrome (desktop); actual public website.
+URL observed: https://almaz.infinityfreeapp.com/?i=1
+
+T-09: Selected KK, RU and EN. HTML lang was kk, ru and en respectively.
+KK privacy: stated no phone, home address, grades, documents or private photos; language choice is stored.
+RU privacy: same information and saved language choice.
+EN privacy: same information and saved language choice.
+Result: PASS.
+
+T-04: Selected EN and reloaded. The observed HTML lang after reload was en.
+URL after reload: https://almaz.infinityfreeapp.com/?i=1&lang=en
+Result: PASS.
+
+These are browser observations, not screenshots and not a human participant usability test.

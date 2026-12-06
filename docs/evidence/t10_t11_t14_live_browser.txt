@@ -1,0 +1,5 @@
+2026-12-06. AI-assisted verification in Chrome on the public site.
+T-10: observed three project/contact anchors (repository, GitHub profile and Telegram), all HTTPS with target=_blank and rel="noopener noreferrer". Repository was readable through Git. Existing author screenshots t10_github_link.png and t10_telegram_link.png show the contact destinations opening; agent did not open the social destinations again.
+T-11: 17 consecutive Tab presses on the English desktop page, starting with Skip to content and ending with Telegram. All focused elements had a solid 3px outline. Main had tabindex=-1. PASS for the desktop keyboard sequence.
+T-14: navigating to http://almaz.infinityfreeapp.com yielded https://almaz.infinityfreeapp.com/. Observed favicon, CSS, content.js and app.js all loaded via HTTPS. No HTTP source assets in the inspected page. PASS.
+The hosted header computed background was rgb(11, 15, 23), fully opaque. Viewport 1363 px; this is not a 375 px retest.

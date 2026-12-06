@@ -16,4 +16,4 @@ Full review text: [ai/exchange-06.md](../ai/exchange-06.md). Every finding was c
 | R-06 | Add Open Graph/Twitter tags and move to a framework/build step | rejected | Not needed by any requirement; adds an external image, complexity and more code to explain | requirements.csv (scope: no framework, no build step), docs/03_design.md decision 3 |
 
 ## Student confirmation
-TODO: write in one or two sentences, in your own words, that you read the review, ran the checks yourself and agree with these decisions. Change any row you do not agree with.
+The mobile-menu, focus and language changes are reflected in the repository. The author reported the checks completed. AI-assisted verification independently confirmed the opaque header and keyboard focus on the hosted desktop site; exact 375 px evidence was not supplied. CSP remains a documented limitation.

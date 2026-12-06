@@ -1,5 +1,8 @@
-URL: https://TODO-your-subdomain.freedev.app
+URL: https://almaz.infinityfreeapp.com
 Commit: v1.0
 Test credentials: not required
 Known limitations:
-- TODO: list real limitations, for example: content needs JavaScript; no contact form.
+- The content needs JavaScript to show.
+- No contact form; contact is through GitHub and Telegram.
+- No Content-Security-Policy yet.
+- InfinityFree may add ?i=... to the URL.

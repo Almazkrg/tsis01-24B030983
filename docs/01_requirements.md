@@ -34,8 +34,8 @@ Login or authentication (`has_auth` is false), blog, CMS, contact form, analytic
 ## Backlog and iterations
 | Iteration | Items | Status |
 | --- | --- | --- |
-| 1 | FR-01 to FR-06, FR-09, NFR-01 to NFR-04, NFR-06, NFR-07 | TODO: update after Checkpoint 01 |
-| 2 | FR-07, FR-08, FR-10, NFR-05 | TODO: update after Checkpoint 03 |
+| 1 | FR-01 to FR-06, FR-09, NFR-01 to NFR-04, NFR-06, NFR-07 | Implemented in the first iteration; exact teacher feedback not recorded |
+| 2 | FR-07, FR-08, FR-10, NFR-05 | Implemented in the second iteration; exact teacher feedback not recorded |
 
 ### What changed after each supervision checkpoint
-TODO: write only what really changed after your real teacher checkpoints. If a checkpoint did not happen, write "did not happen".
+The author reported that the checkpoints were completed. Exact dates, teacher comments and changes attributable to each checkpoint were not supplied; see docs/08_checkpoints.md. The documented project changes include real CV content, the dark design, spelling consistency, a solid mobile header, keyboard accessibility and deployment.

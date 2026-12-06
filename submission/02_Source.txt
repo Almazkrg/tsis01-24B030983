@@ -1,3 +1,3 @@
-Repository: https://github.com/TODO-user/tsis01-TODO-StudentID
-Vibe-coding platform: TODO name
-Vibe platform project: TODO https link (or "none")
+Repository: https://github.com/Almazkrg/tsis01-24B030983
+Vibe-coding platform: Claude
+Vibe platform project: none
