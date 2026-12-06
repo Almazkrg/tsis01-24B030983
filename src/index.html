@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal website — KBTU student portfolio</title>
+  <meta name="description" content="Personal website of a KBTU student: education, subjects, activities, projects and plans.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#intro" data-i18n="brand">portfolio</a>
+
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk">KK</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en">EN</button>
+      </div>
+
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="nav.menu">
+        <span class="bars" aria-hidden="true"></span>
+        <span class="sr" data-i18n="nav.menu">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="nav" data-i18n-aria="nav.label" aria-label="Main">
+        <a href="#intro" data-i18n="nav.intro">Intro</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+        <a href="#activities" data-i18n="nav.activities">Activities</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#plans" data-i18n="nav.plans">Plans</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section data-section="intro" id="intro" class="hero" aria-labelledby="intro-h">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="intro-h" data-i18n="intro.heading"></h1>
+          <p class="lead" data-i18n="intro.text"></p>
+          <a class="btn" href="#projects" data-i18n="intro.cta"></a>
+        </div>
+        <div class="term" role="group" data-i18n-aria="intro.panelLabel" aria-label="Profile summary">
+          <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <pre class="term-body" id="profile-panel"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section data-section="education" id="education" aria-labelledby="education-h">
+      <div class="wrap">
+        <h2 id="education-h" data-i18n="education.heading"></h2>
+        <dl class="facts" id="education-facts"></dl>
+      </div>
+    </section>
+
+    <section data-section="subjects" id="subjects" aria-labelledby="subjects-h">
+      <div class="wrap">
+        <h2 id="subjects-h" data-i18n="subjects.heading"></h2>
+        <p class="note" data-i18n="subjects.intro"></p>
+        <ul class="rows" data-list="subjects"></ul>
+      </div>
+    </section>
+
+    <section data-section="activities" id="activities" aria-labelledby="activities-h">
+      <div class="wrap">
+        <h2 id="activities-h" data-i18n="activities.heading"></h2>
+        <ul class="rows" data-list="activities"></ul>
+      </div>
+    </section>
+
+    <section data-section="projects" id="projects" aria-labelledby="projects-h">
+      <div class="wrap">
+        <h2 id="projects-h" data-i18n="projects.heading"></h2>
+        <ul class="rows" data-list="projects"></ul>
+      </div>
+    </section>
+
+    <section data-section="plans" id="plans" aria-labelledby="plans-h">
+      <div class="wrap">
+        <h2 id="plans-h" data-i18n="plans.heading"></h2>
+        <ol class="steps" data-list="plans"></ol>
+      </div>
+    </section>
+
+    <section data-section="contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <h2 id="contact-h" data-i18n="contact.heading"></h2>
+        <p class="note" data-i18n="contact.text"></p>
+        <ul class="rows" data-list="contact"></ul>
+      </div>
+    </section>
+
+    <section data-section="privacy" id="privacy" aria-labelledby="privacy-h">
+      <div class="wrap">
+        <h2 id="privacy-h" data-i18n="privacy.heading"></h2>
+        <p data-i18n="privacy.text"></p>
+        <p data-i18n="privacy.storage"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><p data-i18n="footer"></p></div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">This site needs JavaScript to show its content in Kazakh, Russian and English.</p>
+  </noscript>
+
+  <script src="assets/content.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
